@@ -1,0 +1,79 @@
+
+body{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.header{
+  text-align: center;
+}
+
+.inputTodo{
+  display: flex;
+flex-direction: column;
+align-items: center;
+}
+.inputTodo>input{
+  margin-bottom: 20px;
+   height: 30px;
+  width: 300px;
+  background-color: aliceblue;
+  border-radius: 10px;
+}
+
+.inputTodo>button{
+border-radius: 50%;
+height: 40px;
+width: 40px;
+font-size: 1.5rem;
+background-color: brown;
+color: white;
+  margin-bottom: 20px;
+}
+
+
+.todolist{
+display: flex;
+ flex-direction: column;
+  align-items: center;
+ 
+}
+
+.todo{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  height: 50px;
+  width: 350px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(184, 129, 233);
+  margin: 5px;
+   padding: 0px 30px;
+}
+
+
+.todo button{
+  height: 30px;
+  width: 70px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  border: none;
+}
+
+
+
+.todo input{
+  height: 20px;
+  width: 20px;
+  margin-right: 10px;
+}
+
+.todo .insideTodo{
+  display: flex;
+  align-items: center;
+}
+
+.todo p{
+  font-size: 1.2rem;
+
+}
